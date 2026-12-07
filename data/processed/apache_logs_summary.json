@@ -1,0 +1,43 @@
+{
+  "source_file": "C:\\Users\\ASWANTH\\OneDrive\\Desktop\\MindX\\data\\raw\\sample_apache_access.log",
+  "total_lines_read": 150,
+  "valid_records_parsed": 150,
+  "malformed_lines_skipped": 0,
+  "status_code_distribution": {
+    "200": 104,
+    "500": 18,
+    "504": 20,
+    "408": 3,
+    "502": 4,
+    "400": 1
+  },
+  "endpoint_performance": {
+    "/api/v1/auth/login": {
+      "request_count": 22,
+      "avg_latency_ms": 818.1,
+      "max_latency_ms": 1429
+    },
+    "/api/v1/exam/questions": {
+      "request_count": 60,
+      "avg_latency_ms": 917.7,
+      "max_latency_ms": 2173
+    },
+    "/api/v1/exam/submit": {
+      "request_count": 36,
+      "avg_latency_ms": 987.2,
+      "max_latency_ms": 2104
+    },
+    "/static/exam-portal.bundle.js": {
+      "request_count": 14,
+      "avg_latency_ms": 781.3,
+      "max_latency_ms": 1392
+    },
+    "/api/v1/student/heartbeat": {
+      "request_count": 18,
+      "avg_latency_ms": 935.7,
+      "max_latency_ms": 1755
+    }
+  },
+  "time_window_buckets": 150,
+  "data_provenance": "Observed web server logs; no CPU/DB metrics inferred directly from log text."
+}

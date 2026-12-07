@@ -1,0 +1,2914 @@
+[
+  {
+    "incident_id": "INC-2025-0005",
+    "timestamp": "2025-02-10T09:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0006",
+    "timestamp": "2025-02-10T09:06:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0014",
+    "timestamp": "2025-02-10T09:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 22.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0015",
+    "timestamp": "2025-02-10T09:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0016",
+    "timestamp": "2025-02-10T09:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0017",
+    "timestamp": "2025-02-10T09:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0022",
+    "timestamp": "2025-02-10T09:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0029",
+    "timestamp": "2025-02-10T09:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0040",
+    "timestamp": "2025-02-10T09:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 14 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0045",
+    "timestamp": "2025-02-10T09:45:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0059",
+    "timestamp": "2025-02-10T09:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0060",
+    "timestamp": "2025-02-10T10:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0064",
+    "timestamp": "2025-02-10T10:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0066",
+    "timestamp": "2025-02-10T10:06:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0074",
+    "timestamp": "2025-02-10T10:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 19.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0077",
+    "timestamp": "2025-02-10T10:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0095",
+    "timestamp": "2025-02-10T10:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0096",
+    "timestamp": "2025-02-10T10:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0099",
+    "timestamp": "2025-02-10T10:39:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0101",
+    "timestamp": "2025-02-10T10:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0102",
+    "timestamp": "2025-02-10T10:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0104",
+    "timestamp": "2025-02-10T10:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0113",
+    "timestamp": "2025-02-10T10:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0114",
+    "timestamp": "2025-02-10T10:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0119",
+    "timestamp": "2025-02-10T10:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0122",
+    "timestamp": "2025-02-10T11:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 38.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0128",
+    "timestamp": "2025-02-10T11:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0129",
+    "timestamp": "2025-02-10T11:09:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0130",
+    "timestamp": "2025-02-10T11:10:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0136",
+    "timestamp": "2025-02-10T11:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 38 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0140",
+    "timestamp": "2025-02-10T11:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0144",
+    "timestamp": "2025-02-10T11:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0147",
+    "timestamp": "2025-02-10T11:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0162",
+    "timestamp": "2025-02-10T11:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0164",
+    "timestamp": "2025-02-10T11:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0168",
+    "timestamp": "2025-02-10T11:48:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0173",
+    "timestamp": "2025-02-10T11:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0174",
+    "timestamp": "2025-02-10T11:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0182",
+    "timestamp": "2025-02-10T12:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0184",
+    "timestamp": "2025-02-10T12:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0185",
+    "timestamp": "2025-02-10T12:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0200",
+    "timestamp": "2025-02-10T12:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0201",
+    "timestamp": "2025-02-10T12:21:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0202",
+    "timestamp": "2025-02-10T12:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0207",
+    "timestamp": "2025-02-10T12:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0209",
+    "timestamp": "2025-02-10T12:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0215",
+    "timestamp": "2025-02-10T12:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0216",
+    "timestamp": "2025-02-10T12:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0218",
+    "timestamp": "2025-02-10T12:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 7.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0227",
+    "timestamp": "2025-02-10T12:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0230",
+    "timestamp": "2025-02-10T12:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0237",
+    "timestamp": "2025-02-10T12:57:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0239",
+    "timestamp": "2025-02-10T12:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0244",
+    "timestamp": "2025-02-10T13:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0250",
+    "timestamp": "2025-02-10T13:10:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0251",
+    "timestamp": "2025-02-10T13:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0252",
+    "timestamp": "2025-02-10T13:12:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0254",
+    "timestamp": "2025-02-10T13:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0256",
+    "timestamp": "2025-02-10T13:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0262",
+    "timestamp": "2025-02-10T13:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0266",
+    "timestamp": "2025-02-10T13:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0268",
+    "timestamp": "2025-02-10T13:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0269",
+    "timestamp": "2025-02-10T13:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0280",
+    "timestamp": "2025-02-10T13:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0281",
+    "timestamp": "2025-02-10T13:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0288",
+    "timestamp": "2025-02-10T13:48:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0291",
+    "timestamp": "2025-02-10T13:51:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0294",
+    "timestamp": "2025-02-10T13:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0298",
+    "timestamp": "2025-02-10T13:58:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0299",
+    "timestamp": "2025-02-10T13:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0300",
+    "timestamp": "2025-02-10T14:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0305",
+    "timestamp": "2025-02-10T14:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0309",
+    "timestamp": "2025-02-10T14:09:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0316",
+    "timestamp": "2025-02-10T14:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0320",
+    "timestamp": "2025-02-10T14:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0327",
+    "timestamp": "2025-02-10T14:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0328",
+    "timestamp": "2025-02-10T14:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 31 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0333",
+    "timestamp": "2025-02-10T14:33:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0342",
+    "timestamp": "2025-02-10T14:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0344",
+    "timestamp": "2025-02-10T14:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0351",
+    "timestamp": "2025-02-10T14:51:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0359",
+    "timestamp": "2025-02-10T14:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0362",
+    "timestamp": "2025-02-10T15:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0364",
+    "timestamp": "2025-02-10T15:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0368",
+    "timestamp": "2025-02-10T15:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 28.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0369",
+    "timestamp": "2025-02-10T15:09:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0371",
+    "timestamp": "2025-02-10T15:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0387",
+    "timestamp": "2025-02-10T15:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0390",
+    "timestamp": "2025-02-10T15:30:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0394",
+    "timestamp": "2025-02-10T15:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0395",
+    "timestamp": "2025-02-10T15:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0398",
+    "timestamp": "2025-02-10T15:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0400",
+    "timestamp": "2025-02-10T15:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0405",
+    "timestamp": "2025-02-10T15:45:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0407",
+    "timestamp": "2025-02-10T15:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0420",
+    "timestamp": "2025-02-10T16:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0423",
+    "timestamp": "2025-02-10T16:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0429",
+    "timestamp": "2025-02-10T16:09:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0431",
+    "timestamp": "2025-02-10T16:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0448",
+    "timestamp": "2025-02-10T16:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0449",
+    "timestamp": "2025-02-10T16:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0453",
+    "timestamp": "2025-02-10T16:33:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0454",
+    "timestamp": "2025-02-10T16:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0456",
+    "timestamp": "2025-02-10T16:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0461",
+    "timestamp": "2025-02-10T16:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0464",
+    "timestamp": "2025-02-10T16:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0467",
+    "timestamp": "2025-02-10T16:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0471",
+    "timestamp": "2025-02-10T16:51:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0474",
+    "timestamp": "2025-02-10T16:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0486",
+    "timestamp": "2025-02-10T17:06:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0497",
+    "timestamp": "2025-02-10T17:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0502",
+    "timestamp": "2025-02-10T17:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0506",
+    "timestamp": "2025-02-10T17:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0510",
+    "timestamp": "2025-02-10T17:30:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0527",
+    "timestamp": "2025-02-10T17:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0528",
+    "timestamp": "2025-02-10T17:48:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0533",
+    "timestamp": "2025-02-10T17:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0545",
+    "timestamp": "2025-02-10T18:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0563",
+    "timestamp": "2025-02-10T18:23:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0572",
+    "timestamp": "2025-02-10T18:32:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0590",
+    "timestamp": "2025-02-10T18:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 29.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0592",
+    "timestamp": "2025-02-10T18:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0594",
+    "timestamp": "2025-02-10T18:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0604",
+    "timestamp": "2025-02-10T19:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 32 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0608",
+    "timestamp": "2025-02-10T19:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 20.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0612",
+    "timestamp": "2025-02-10T19:12:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0614",
+    "timestamp": "2025-02-10T19:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0615",
+    "timestamp": "2025-02-10T19:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0616",
+    "timestamp": "2025-02-10T19:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0617",
+    "timestamp": "2025-02-10T19:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0620",
+    "timestamp": "2025-02-10T19:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0624",
+    "timestamp": "2025-02-10T19:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0627",
+    "timestamp": "2025-02-10T19:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0628",
+    "timestamp": "2025-02-10T19:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0638",
+    "timestamp": "2025-02-10T19:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0640",
+    "timestamp": "2025-02-10T19:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0644",
+    "timestamp": "2025-02-10T19:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 24.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0651",
+    "timestamp": "2025-02-10T19:51:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0657",
+    "timestamp": "2025-02-10T19:57:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0660",
+    "timestamp": "2025-02-10T20:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0675",
+    "timestamp": "2025-02-10T20:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0684",
+    "timestamp": "2025-02-10T20:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0688",
+    "timestamp": "2025-02-10T20:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0700",
+    "timestamp": "2025-02-10T20:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0701",
+    "timestamp": "2025-02-10T20:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0702",
+    "timestamp": "2025-02-10T20:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0707",
+    "timestamp": "2025-02-10T20:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0722",
+    "timestamp": "2025-02-10T21:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0724",
+    "timestamp": "2025-02-10T21:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 26 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0728",
+    "timestamp": "2025-02-10T21:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0734",
+    "timestamp": "2025-02-10T21:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0735",
+    "timestamp": "2025-02-10T21:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0741",
+    "timestamp": "2025-02-10T21:21:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0742",
+    "timestamp": "2025-02-10T21:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0744",
+    "timestamp": "2025-02-10T21:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0752",
+    "timestamp": "2025-02-10T21:32:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 37.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0755",
+    "timestamp": "2025-02-10T21:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0756",
+    "timestamp": "2025-02-10T21:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0764",
+    "timestamp": "2025-02-10T21:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0776",
+    "timestamp": "2025-02-10T21:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0777",
+    "timestamp": "2025-02-10T21:57:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0782",
+    "timestamp": "2025-02-10T22:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0783",
+    "timestamp": "2025-02-10T22:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0784",
+    "timestamp": "2025-02-10T22:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 20 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0785",
+    "timestamp": "2025-02-10T22:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0786",
+    "timestamp": "2025-02-10T22:06:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0788",
+    "timestamp": "2025-02-10T22:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 35.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0790",
+    "timestamp": "2025-02-10T22:10:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0821",
+    "timestamp": "2025-02-10T22:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0822",
+    "timestamp": "2025-02-10T22:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0827",
+    "timestamp": "2025-02-10T22:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0830",
+    "timestamp": "2025-02-10T22:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0832",
+    "timestamp": "2025-02-10T22:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0836",
+    "timestamp": "2025-02-10T22:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0837",
+    "timestamp": "2025-02-10T22:57:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0842",
+    "timestamp": "2025-02-10T23:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0849",
+    "timestamp": "2025-02-10T23:09:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0854",
+    "timestamp": "2025-02-10T23:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0862",
+    "timestamp": "2025-02-10T23:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0867",
+    "timestamp": "2025-02-10T23:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0875",
+    "timestamp": "2025-02-10T23:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0881",
+    "timestamp": "2025-02-10T23:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0882",
+    "timestamp": "2025-02-10T23:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0890",
+    "timestamp": "2025-02-10T23:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0892",
+    "timestamp": "2025-02-10T23:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0898",
+    "timestamp": "2025-02-10T23:58:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0899",
+    "timestamp": "2025-02-10T23:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0905",
+    "timestamp": "2025-02-11T00:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0927",
+    "timestamp": "2025-02-11T00:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0929",
+    "timestamp": "2025-02-11T00:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0930",
+    "timestamp": "2025-02-11T00:30:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0932",
+    "timestamp": "2025-02-11T00:32:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0934",
+    "timestamp": "2025-02-11T00:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0936",
+    "timestamp": "2025-02-11T00:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0953",
+    "timestamp": "2025-02-11T00:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0956",
+    "timestamp": "2025-02-11T00:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0966",
+    "timestamp": "2025-02-11T01:06:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0971",
+    "timestamp": "2025-02-11T01:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0974",
+    "timestamp": "2025-02-11T01:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0975",
+    "timestamp": "2025-02-11T01:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0987",
+    "timestamp": "2025-02-11T01:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0989",
+    "timestamp": "2025-02-11T01:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0994",
+    "timestamp": "2025-02-11T01:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-0995",
+    "timestamp": "2025-02-11T01:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-0996",
+    "timestamp": "2025-02-11T01:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1004",
+    "timestamp": "2025-02-11T01:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1006",
+    "timestamp": "2025-02-11T01:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1008",
+    "timestamp": "2025-02-11T01:48:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1023",
+    "timestamp": "2025-02-11T02:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1038",
+    "timestamp": "2025-02-11T02:18:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1048",
+    "timestamp": "2025-02-11T02:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1050",
+    "timestamp": "2025-02-11T02:30:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1054",
+    "timestamp": "2025-02-11T02:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1056",
+    "timestamp": "2025-02-11T02:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1061",
+    "timestamp": "2025-02-11T02:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1065",
+    "timestamp": "2025-02-11T02:45:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1066",
+    "timestamp": "2025-02-11T02:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1073",
+    "timestamp": "2025-02-11T02:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1080",
+    "timestamp": "2025-02-11T03:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1085",
+    "timestamp": "2025-02-11T03:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1094",
+    "timestamp": "2025-02-11T03:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1103",
+    "timestamp": "2025-02-11T03:23:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1107",
+    "timestamp": "2025-02-11T03:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1109",
+    "timestamp": "2025-02-11T03:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1115",
+    "timestamp": "2025-02-11T03:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1119",
+    "timestamp": "2025-02-11T03:39:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1122",
+    "timestamp": "2025-02-11T03:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1126",
+    "timestamp": "2025-02-11T03:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1130",
+    "timestamp": "2025-02-11T03:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1132",
+    "timestamp": "2025-02-11T03:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 33 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1133",
+    "timestamp": "2025-02-11T03:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1142",
+    "timestamp": "2025-02-11T04:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1144",
+    "timestamp": "2025-02-11T04:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1146",
+    "timestamp": "2025-02-11T04:06:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1150",
+    "timestamp": "2025-02-11T04:10:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1154",
+    "timestamp": "2025-02-11T04:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 40.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1157",
+    "timestamp": "2025-02-11T04:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1164",
+    "timestamp": "2025-02-11T04:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1166",
+    "timestamp": "2025-02-11T04:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1185",
+    "timestamp": "2025-02-11T04:45:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1188",
+    "timestamp": "2025-02-11T04:48:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1190",
+    "timestamp": "2025-02-11T04:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1194",
+    "timestamp": "2025-02-11T04:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1196",
+    "timestamp": "2025-02-11T04:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1200",
+    "timestamp": "2025-02-11T05:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1203",
+    "timestamp": "2025-02-11T05:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1212",
+    "timestamp": "2025-02-11T05:12:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1220",
+    "timestamp": "2025-02-11T05:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1226",
+    "timestamp": "2025-02-11T05:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1233",
+    "timestamp": "2025-02-11T05:33:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1235",
+    "timestamp": "2025-02-11T05:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1239",
+    "timestamp": "2025-02-11T05:39:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1241",
+    "timestamp": "2025-02-11T05:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1245",
+    "timestamp": "2025-02-11T05:45:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1247",
+    "timestamp": "2025-02-11T05:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1253",
+    "timestamp": "2025-02-11T05:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1254",
+    "timestamp": "2025-02-11T05:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1257",
+    "timestamp": "2025-02-11T05:57:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1259",
+    "timestamp": "2025-02-11T05:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1260",
+    "timestamp": "2025-02-11T06:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1270",
+    "timestamp": "2025-02-11T06:10:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 5 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1271",
+    "timestamp": "2025-02-11T06:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1276",
+    "timestamp": "2025-02-11T06:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1280",
+    "timestamp": "2025-02-11T06:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1282",
+    "timestamp": "2025-02-11T06:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 34 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1302",
+    "timestamp": "2025-02-11T06:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1306",
+    "timestamp": "2025-02-11T06:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1307",
+    "timestamp": "2025-02-11T06:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1310",
+    "timestamp": "2025-02-11T06:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1312",
+    "timestamp": "2025-02-11T06:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1313",
+    "timestamp": "2025-02-11T06:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1316",
+    "timestamp": "2025-02-11T06:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1318",
+    "timestamp": "2025-02-11T06:58:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 19 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1322",
+    "timestamp": "2025-02-11T07:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1323",
+    "timestamp": "2025-02-11T07:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1328",
+    "timestamp": "2025-02-11T07:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1329",
+    "timestamp": "2025-02-11T07:09:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1334",
+    "timestamp": "2025-02-11T07:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 35.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1336",
+    "timestamp": "2025-02-11T07:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1340",
+    "timestamp": "2025-02-11T07:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1350",
+    "timestamp": "2025-02-11T07:30:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1352",
+    "timestamp": "2025-02-11T07:32:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1354",
+    "timestamp": "2025-02-11T07:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1356",
+    "timestamp": "2025-02-11T07:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1358",
+    "timestamp": "2025-02-11T07:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1360",
+    "timestamp": "2025-02-11T07:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1370",
+    "timestamp": "2025-02-11T07:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1371",
+    "timestamp": "2025-02-11T07:51:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1372",
+    "timestamp": "2025-02-11T07:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1373",
+    "timestamp": "2025-02-11T07:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1384",
+    "timestamp": "2025-02-11T08:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1385",
+    "timestamp": "2025-02-11T08:05:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1388",
+    "timestamp": "2025-02-11T08:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 28.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1395",
+    "timestamp": "2025-02-11T08:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1396",
+    "timestamp": "2025-02-11T08:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1400",
+    "timestamp": "2025-02-11T08:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1402",
+    "timestamp": "2025-02-11T08:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1406",
+    "timestamp": "2025-02-11T08:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 37.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1415",
+    "timestamp": "2025-02-11T08:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1418",
+    "timestamp": "2025-02-11T08:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1419",
+    "timestamp": "2025-02-11T08:39:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1432",
+    "timestamp": "2025-02-11T08:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1434",
+    "timestamp": "2025-02-11T08:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1438",
+    "timestamp": "2025-02-11T08:58:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1443",
+    "timestamp": "2025-02-11T09:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1450",
+    "timestamp": "2025-02-11T09:10:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1451",
+    "timestamp": "2025-02-11T09:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1454",
+    "timestamp": "2025-02-11T09:14:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 25.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1455",
+    "timestamp": "2025-02-11T09:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1458",
+    "timestamp": "2025-02-11T09:18:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1460",
+    "timestamp": "2025-02-11T09:20:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1462",
+    "timestamp": "2025-02-11T09:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1464",
+    "timestamp": "2025-02-11T09:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1467",
+    "timestamp": "2025-02-11T09:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1474",
+    "timestamp": "2025-02-11T09:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1478",
+    "timestamp": "2025-02-11T09:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 12.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1479",
+    "timestamp": "2025-02-11T09:39:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1482",
+    "timestamp": "2025-02-11T09:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1484",
+    "timestamp": "2025-02-11T09:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1486",
+    "timestamp": "2025-02-11T09:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1488",
+    "timestamp": "2025-02-11T09:48:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1490",
+    "timestamp": "2025-02-11T09:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 34.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1493",
+    "timestamp": "2025-02-11T09:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1494",
+    "timestamp": "2025-02-11T09:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1499",
+    "timestamp": "2025-02-11T09:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1511",
+    "timestamp": "2025-02-11T10:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1515",
+    "timestamp": "2025-02-11T10:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1517",
+    "timestamp": "2025-02-11T10:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1523",
+    "timestamp": "2025-02-11T10:23:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1524",
+    "timestamp": "2025-02-11T10:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1526",
+    "timestamp": "2025-02-11T10:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1527",
+    "timestamp": "2025-02-11T10:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1535",
+    "timestamp": "2025-02-11T10:35:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Very high ping (>400ms) between student client and exam server.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1536",
+    "timestamp": "2025-02-11T10:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1541",
+    "timestamp": "2025-02-11T10:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1546",
+    "timestamp": "2025-02-11T10:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1550",
+    "timestamp": "2025-02-11T10:50:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1554",
+    "timestamp": "2025-02-11T10:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1556",
+    "timestamp": "2025-02-11T10:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1559",
+    "timestamp": "2025-02-11T10:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1563",
+    "timestamp": "2025-02-11T11:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1566",
+    "timestamp": "2025-02-11T11:06:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1568",
+    "timestamp": "2025-02-11T11:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1571",
+    "timestamp": "2025-02-11T11:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1572",
+    "timestamp": "2025-02-11T11:12:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1576",
+    "timestamp": "2025-02-11T11:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1577",
+    "timestamp": "2025-02-11T11:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1586",
+    "timestamp": "2025-02-11T11:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1588",
+    "timestamp": "2025-02-11T11:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1589",
+    "timestamp": "2025-02-11T11:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1596",
+    "timestamp": "2025-02-11T11:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1598",
+    "timestamp": "2025-02-11T11:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 8.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1599",
+    "timestamp": "2025-02-11T11:39:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1600",
+    "timestamp": "2025-02-11T11:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 3 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1601",
+    "timestamp": "2025-02-11T11:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1602",
+    "timestamp": "2025-02-11T11:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1618",
+    "timestamp": "2025-02-11T11:58:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Scores and question images failed to load on time.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1622",
+    "timestamp": "2025-02-11T12:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "System is taking more than 10 seconds to render Question 27.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1623",
+    "timestamp": "2025-02-11T12:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1624",
+    "timestamp": "2025-02-11T12:04:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1628",
+    "timestamp": "2025-02-11T12:08:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1629",
+    "timestamp": "2025-02-11T12:09:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1631",
+    "timestamp": "2025-02-11T12:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1635",
+    "timestamp": "2025-02-11T12:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1636",
+    "timestamp": "2025-02-11T12:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 2 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1637",
+    "timestamp": "2025-02-11T12:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1638",
+    "timestamp": "2025-02-11T12:18:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1641",
+    "timestamp": "2025-02-11T12:21:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1644",
+    "timestamp": "2025-02-11T12:24:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1646",
+    "timestamp": "2025-02-11T12:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1647",
+    "timestamp": "2025-02-11T12:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1662",
+    "timestamp": "2025-02-11T12:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1667",
+    "timestamp": "2025-02-11T12:47:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1671",
+    "timestamp": "2025-02-11T12:51:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Portal responsiveness degraded progressively during the second hour of exam.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1679",
+    "timestamp": "2025-02-11T12:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1680",
+    "timestamp": "2025-02-11T13:00:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Internal Server Error (500) when clicking 'Finish Exam'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1682",
+    "timestamp": "2025-02-11T13:02:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1691",
+    "timestamp": "2025-02-11T13:11:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1695",
+    "timestamp": "2025-02-11T13:15:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1696",
+    "timestamp": "2025-02-11T13:16:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1697",
+    "timestamp": "2025-02-11T13:17:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Connection timed out; reconnecting websocket banner shown.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1698",
+    "timestamp": "2025-02-11T13:18:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1702",
+    "timestamp": "2025-02-11T13:22:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1706",
+    "timestamp": "2025-02-11T13:26:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1707",
+    "timestamp": "2025-02-11T13:27:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1708",
+    "timestamp": "2025-02-11T13:28:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1710",
+    "timestamp": "2025-02-11T13:30:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1716",
+    "timestamp": "2025-02-11T13:36:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1718",
+    "timestamp": "2025-02-11T13:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1722",
+    "timestamp": "2025-02-11T13:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1725",
+    "timestamp": "2025-02-11T13:45:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1726",
+    "timestamp": "2025-02-11T13:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1728",
+    "timestamp": "2025-02-11T13:48:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Unhandled exception in auth microservice token verification.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1731",
+    "timestamp": "2025-02-11T13:51:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1732",
+    "timestamp": "2025-02-11T13:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1733",
+    "timestamp": "2025-02-11T13:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1734",
+    "timestamp": "2025-02-11T13:54:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1736",
+    "timestamp": "2025-02-11T13:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1743",
+    "timestamp": "2025-02-11T14:03:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Admin dashboard shows memory warnings on worker node-02.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1761",
+    "timestamp": "2025-02-11T14:21:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Garbage collection freezes the client exam screen every 2 minutes.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1763",
+    "timestamp": "2025-02-11T14:23:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1769",
+    "timestamp": "2025-02-11T14:29:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Network disconnect icon appears intermittently in Main Hall B.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1770",
+    "timestamp": "2025-02-11T14:30:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "Session abruptly terminated with token invalidation error.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1772",
+    "timestamp": "2025-02-11T14:32:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Submit button was spinning for 8 seconds before acknowledging.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1774",
+    "timestamp": "2025-02-11T14:34:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Saving my answer to question 1 resulted in 'Database connection pool exhausted'.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1778",
+    "timestamp": "2025-02-11T14:38:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1780",
+    "timestamp": "2025-02-11T14:40:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1781",
+    "timestamp": "2025-02-11T14:41:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1782",
+    "timestamp": "2025-02-11T14:42:00",
+    "category": "application_failure",
+    "student_complaint_redacted": "TypeError: undefined is not an object (evaluating studentAnswerPayload).",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1784",
+    "timestamp": "2025-02-11T14:44:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Computer lab 3 students reporting unresponsive browser tabs during batch upload.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1786",
+    "timestamp": "2025-02-11T14:46:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Received error code DB_TIMEOUT_ERR_402 upon question page transition.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1792",
+    "timestamp": "2025-02-11T14:52:00",
+    "category": "database_bottleneck",
+    "student_complaint_redacted": "Error: '504 Gateway Timeout' when attempting to load exam questions table.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1793",
+    "timestamp": "2025-02-11T14:53:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1796",
+    "timestamp": "2025-02-11T14:56:00",
+    "category": "cpu_overload",
+    "student_complaint_redacted": "Portal feels extremely laggy when navigating between exam sections.",
+    "sentiment": "critical"
+  },
+  {
+    "incident_id": "INC-2025-1797",
+    "timestamp": "2025-02-11T14:57:00",
+    "category": "memory_pressure",
+    "student_complaint_redacted": "Browser keeps warning of out of memory or tab crashing.",
+    "sentiment": "warning"
+  },
+  {
+    "incident_id": "INC-2025-1799",
+    "timestamp": "2025-02-11T14:59:00",
+    "category": "network_congestion",
+    "student_complaint_redacted": "Packet loss noticed while submitting audio/video proctoring stream.",
+    "sentiment": "warning"
+  }
+]

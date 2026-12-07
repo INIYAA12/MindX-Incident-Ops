@@ -1,0 +1,147 @@
+{
+  "training_timestamp": "2026-10-29T08:44:08.364790Z",
+  "dataset_source": "data\\synthetic\\realistic_exam_incidents.csv",
+  "dataset_rows": 1800,
+  "train_rows": 1440,
+  "test_rows": 360,
+  "classes": [
+    "application_failure",
+    "cpu_overload",
+    "database_bottleneck",
+    "memory_pressure",
+    "network_congestion",
+    "normal"
+  ],
+  "feature_names": [
+    "active_users",
+    "response_time_ms",
+    "cpu_usage_pct",
+    "memory_usage_pct",
+    "db_query_time_ms",
+    "network_latency_ms",
+    "bandwidth_usage_pct",
+    "error_count",
+    "db_ratio",
+    "load_factor",
+    "error_ratio",
+    "latency_ratio"
+  ],
+  "rf_accuracy": 1.0,
+  "baseline_accuracy": 0.1667,
+  "feature_importances": {
+    "active_users": 0.0377,
+    "response_time_ms": 0.1143,
+    "cpu_usage_pct": 0.1191,
+    "memory_usage_pct": 0.1046,
+    "db_query_time_ms": 0.1154,
+    "network_latency_ms": 0.0733,
+    "bandwidth_usage_pct": 0.0895,
+    "error_count": 0.1259,
+    "db_ratio": 0.0877,
+    "load_factor": 0.0244,
+    "error_ratio": 0.0552,
+    "latency_ratio": 0.0527
+  },
+  "classification_report": {
+    "application_failure": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "cpu_overload": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "database_bottleneck": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "memory_pressure": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "network_congestion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 360.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      60,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      60,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      60,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      60,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      60
+    ]
+  ],
+  "data_provenance_note": "Evaluated on synthetic dataset with 33% realistic noise and ambiguous overlapping records."
+}
